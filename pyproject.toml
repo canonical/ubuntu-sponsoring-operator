@@ -5,9 +5,9 @@ requires-python = ">=3.10"
 
 dependencies = [
     "charmlibs-apt~=1.0",
-    "charmlibs-pathops~=1.4.1",
+    "charmlibs-pathops~=1.4.3",
     "charmlibs-systemd~=1.0",
-    "ops~=3.10",
+    "ops~=3.11",
     "pydantic",
 ]
 
@@ -19,7 +19,7 @@ dev = [
     "requests",
     "jubilant",
     "ruff",
-    "urllib3>=2.8.0",
+    "urllib3>=2.8.1",
 ]
 
 # Testing tools configuration
